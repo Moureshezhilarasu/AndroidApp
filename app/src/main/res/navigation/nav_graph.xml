@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_dashboard">
+
+    <fragment
+        android:id="@+id/navigation_dashboard"
+        android:name="com.mouresh.expensetracker.ui.DashboardFragment"
+        android:label="Dashboard">
+        <action
+            android:id="@+id/action_dashboard_to_add_expense"
+            app:destination="@id/navigation_add_expense" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_expenses"
+        android:name="com.mouresh.expensetracker.ui.ExpensesFragment"
+        android:label="Expenses">
+        <action
+            android:id="@+id/action_expenses_to_add_expense"
+            app:destination="@id/navigation_add_expense" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_statistics"
+        android:name="com.mouresh.expensetracker.ui.StatisticsFragment"
+        android:label="Statistics" />
+
+    <fragment
+        android:id="@+id/navigation_add_expense"
+        android:name="com.mouresh.expensetracker.ui.AddExpenseFragment"
+        android:label="Add Expense" />
+
+</navigation>
